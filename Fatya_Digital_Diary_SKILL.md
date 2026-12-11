@@ -1,5 +1,5 @@
 ---
-name: fatya-digital-diary
+name: website-skill
 description: Design, build, extend, and maintain Fatya's maximalist personal portfolio website. Use when creating or editing the Fatya's Digital Diary website, its scrapbook visuals, copy, sections, animations, interactions, responsive layout, or related portfolio assets.
 ---
 
