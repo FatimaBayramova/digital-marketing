@@ -21,6 +21,17 @@ A collection of reusable AI skills for marketing strategy, paid advertising, con
 | [short-form-video-scriptwriting](./short-form-video-scriptwriting/) | High-retention scripting and production blueprint for Instagram Reels, TikTok, and YouTube Shorts. |
 | [conversion-copywriting-messaging](./conversion-copywriting-messaging/) | Direct-response and brand copywriting system grounded in Voice-of-Customer psychology, awareness stages, and persuasion frameworks. |
 | [social-media-content-calendar-system](./social-media-content-calendar-system/) | Strategic social media content engine and 30-day editorial calendar system with content pillars, funnel mapping, and analytics optimization. |
+
+## Creative AI Skills
+
+| Folder | Purpose |
+|---|---|
+| [creative-director-ai](./creative-director-ai/) | Develops strategic creative directions, visual worlds, art direction, and production briefs. |
+| [ad-concept-generator](./ad-concept-generator/) | Generates differentiated advertising concepts and turns selected ideas into executable briefs and test plans. |
+| [visual-storytelling-architect](./visual-storytelling-architect/) | Builds visual narratives, storyboards, continuity guides, and shot-by-shot generation prompts. |
+| [anti-generic-creative](./anti-generic-creative/) | Audits generic AI output and rewrites it into more specific, ownable creative work. |
+| [brand-universe-builder](./brand-universe-builder/) | Builds coherent brand worlds across mythology, characters, voice, visuals, and customer experience. |
+
 ## Folder convention
 
 Each skill lives in its own folder and contains:
